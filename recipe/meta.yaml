@@ -3,7 +3,7 @@
 
 package:
   name: r-bio3d
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3d27e7a64d64db103ab6c9bd25664c77d697c656a28f6e63de6bae0b6c8ad24c
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
